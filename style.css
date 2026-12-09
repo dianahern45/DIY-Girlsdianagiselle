@@ -656,7 +656,7 @@ button:disabled {
    browser window skinny and watch the layout change.
    ===================================================================== */
 @media (max-width: 600px) {
-    .header h1 { font-size: 2rem; }          /* A smaller title so it fits. */
+    .header h1 { font-size: 3rem; }          /* A smaller title so it fits. */
     .message { max-width: 88%; }             /* Bubbles can be wider, since the screen is narrow. */
     .input-area { flex-direction: column; }  /* Stacks the Send button UNDER the text box instead of beside it. */
     button { width: 100%; }                  /* The Send button stretches the full width, so it's easy to tap. */
